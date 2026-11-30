@@ -1,6 +1,6 @@
 # GitHub activity snapshot
 
-Updated **2026-11-29 (UTC)**. These files show the last successful refresh, not a live feed.
+Updated **2026-11-30 (UTC)**. These files show the last successful refresh, not a live feed.
 
 ## Public repositories
 
@@ -10,7 +10,7 @@ Updated **2026-11-29 (UTC)**. These files show the last successful refresh, not 
 
 ## Contribution calendar
 
-Period: **2025-11-30 through 2026-11-29**, inclusive. The calendar contains **409 contributions across 42 active days**.
+Period: **2025-11-30 through 2026-11-30**, inclusive. The calendar contains **410 contributions across 43 active days**.
 
 Source: [the publicly visible GitHub contribution calendar](https://github.com/users/rexkarbu/contributions). GitHub defines which activity appears here. If the account opts to expose anonymous private-contribution counts, the public calendar may include those counts; no private repository names or contents are collected.
 
